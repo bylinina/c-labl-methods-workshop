@@ -2,6 +2,10 @@ cff-version: 1.2.0
 message: "If you use or adapt these materials, please cite them as below."
 title: "Language models for linguistic research: Materials for the C-LaBL Methods Workshop"
 type: software
+version: "1.0"
+license:
+  - MIT
+  - CC-BY-4.0
 authors:
   - family-names: Bylinina
     given-names: Lisa
@@ -12,7 +16,7 @@ date-released: 2026-10-20
 url: "https://github.com/bylinina/c-labl-methods-workshop"
 repository-code: "https://github.com/bylinina/c-labl-methods-workshop"
 abstract: >-
-  Slides, Google Colab notebooks and reading lists for a two-day methods workshop
+  Slides, Google Colab notebooks, reading lists, data sets and small trained models for a two-day methods workshop
   on language models for linguistic and psycholinguistic research: transformer
   anatomy, surprisal, training and evaluation, controlled rearing of small models,
   and interpretability (entropy, attribution, probing, representational similarity).
