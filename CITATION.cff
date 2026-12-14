@@ -4,6 +4,7 @@ title: "Language models for linguistic research: Materials for the C-LaBL Method
 type: software
 version: "1.0.1"
 license: CC-BY-4.0
+doi: 10.5281/zenodo.25212024
 authors:
   - family-names: Bylinina
     given-names: Lisa
