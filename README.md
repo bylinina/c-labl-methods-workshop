@@ -1,5 +1,7 @@
 # Language models for linguistic research
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25212024.svg)](https://doi.org/10.5281/zenodo.25212024)
+
 **C-LaBL Methods Workshop** · [Center for Language, Brain & Learning (C-LaBL)](https://en.uit.no/research/clabl), **UiT The Arctic University of Norway, Tromsø** · Tuesday 20 and Thursday 22 October 2026  
 Taught by [Lisa Bylinina](https://bylinina.github.io) (Utrecht University)
 
