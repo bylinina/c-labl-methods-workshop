@@ -15,19 +15,19 @@ Each session is a lecture followed, after coffee, by a hands-on practical in Goo
 
 | Time | Session | Materials |
 |---|---|---|
-| 10:00–10:50 | **Lecture:** LLM anatomy and computation: tokens, probabilities, attention, decoding | [Slides](https://docs.google.com/presentation/d/18EjiQ3Q95rrcwtfLRTsic0BgHEVNBNwecFZuTvbXR5E/edit?usp=sharing) |
-| 11:05–12:00 | **Practical 1:** Language models up close: tokens, probabilities, surprisal | [Notebook](https://colab.research.google.com/drive/15pMrcr9aITF3wIolI6N0RMB9KcDd_TaU?usp=sharing) · [R version](https://colab.research.google.com/drive/1rwPdTQMDvfN_4N8S4QHfduX4qLvSfG7P?usp=sharing) |
-| 13:00–13:50 | **Lecture:** Training and post-training: training objective, loss, data and scale; evaluation | [Slides](https://docs.google.com/presentation/d/1IONS_Z85dJ4osFSgYW51RFecN9V9B0Av6ksrJq_zcfU/edit?usp=sharing) |
-| 14:05–15:00 | **Practical 2:** Watch a model learn, then test it: a tiny GPT, minimal pairs | [Notebook](https://colab.research.google.com/drive/1po-O-olZlpcCI72MNbh1R3la7GrX8DNR?usp=sharing) |
+| 10:00–10:50 | **Lecture:** LLM anatomy and computation: tokens, probabilities, attention, decoding | [Slides](https://docs.google.com/presentation/d/18EjiQ3Q95rrcwtfLRTsic0BgHEVNBNwecFZuTvbXR5E/edit?usp=sharing) · [PDF](slides/lecture1_llm_anatomy_and_computation.pdf) |
+| 11:05–12:00 | **Practical 1:** Language models up close: tokens, probabilities, surprisal | [Notebook](https://colab.research.google.com/drive/15pMrcr9aITF3wIolI6N0RMB9KcDd_TaU?usp=sharing) · [R version](https://colab.research.google.com/drive/1rwPdTQMDvfN_4N8S4QHfduX4qLvSfG7P?usp=sharing) · [.ipynb](notebooks/practical1_language_models_up_close.ipynb) · [R .ipynb](notebooks/practical1_language_models_up_close_R.ipynb) |
+| 13:00–13:50 | **Lecture:** Training and post-training: training objective, loss, data and scale; evaluation | [Slides](https://docs.google.com/presentation/d/1IONS_Z85dJ4osFSgYW51RFecN9V9B0Av6ksrJq_zcfU/edit?usp=sharing) · [PDF](slides/lecture2_training_and_post-training.pdf) |
+| 14:05–15:00 | **Practical 2:** Watch a model learn, then test it: a tiny GPT, minimal pairs | [Notebook](https://colab.research.google.com/drive/1po-O-olZlpcCI72MNbh1R3la7GrX8DNR?usp=sharing) · [.ipynb](notebooks/practical2_watch_a_model_learn.ipynb) |
 
 ### Day 2 · Thursday 22 October · Room 2.072, ILP building
 
 | Time | Session | Materials |
 |---|---|---|
-| 10:00–10:50 | **Lecture:** Models as learners: input, controlled rearing, grounding | [Slides](https://docs.google.com/presentation/d/1Ov44Y3gPWT0BVax5FG5wc1vxbtd_rJnXqKh6OEOkIwA/edit?usp=sharing) |
-| 11:05–12:00 | **Practical 3:** Controlled rearing with tiny models: word order, first language | [Notebook](https://colab.research.google.com/drive/1GhoGQAQI_ktxzxZr_v9jKSJXXcTMkf-O?usp=sharing) |
-| 13:00–13:50 | **Lecture:** Opening the black box: entropy, attribution, probing, similarity | [Slides](https://docs.google.com/presentation/d/18Oha_la639PtLh-gJ8srRIZmJeTqQxfMMrlptFICJFQ/edit?usp=sharing) |
-| 14:05–15:00 | **Practical 4:** Entropy, attribution, probing, similarity across languages | [Notebook](https://colab.research.google.com/drive/1axpAG9R5EPWDjpq7jfZmHu3fxMv9e7wk?usp=sharing) |
+| 10:00–10:50 | **Lecture:** Models as learners: input, controlled rearing, grounding | [Slides](https://docs.google.com/presentation/d/1Ov44Y3gPWT0BVax5FG5wc1vxbtd_rJnXqKh6OEOkIwA/edit?usp=sharing) · [PDF](slides/lecture3_models_as_learners.pdf) |
+| 11:05–12:00 | **Practical 3:** Controlled rearing with tiny models: word order, first language | [Notebook](https://colab.research.google.com/drive/1GhoGQAQI_ktxzxZr_v9jKSJXXcTMkf-O?usp=sharing) · [.ipynb](notebooks/practical3_controlled_rearing.ipynb) |
+| 13:00–13:50 | **Lecture:** Opening the black box: entropy, attribution, probing, similarity | [Slides](https://docs.google.com/presentation/d/18Oha_la639PtLh-gJ8srRIZmJeTqQxfMMrlptFICJFQ/edit?usp=sharing) · [PDF](slides/lecture4_opening_the_black_box.pdf) |
+| 14:05–15:00 | **Practical 4:** Entropy, attribution, probing, similarity across languages | [Notebook](https://colab.research.google.com/drive/1axpAG9R5EPWDjpq7jfZmHu3fxMv9e7wk?usp=sharing) · [.ipynb](notebooks/practical4_entropy_attribution_probing_similarity.ipynb) |
 
 Coffee 10:50–11:05 and 13:50–14:05; lunch 12:00–13:00. Both days are also streamed on Teams.
 
@@ -78,8 +78,16 @@ Lisa Bylinina · [bylinina.github.io](https://bylinina.github.io) · bylinina@gm
 ```
 README.md      this page: who it is for, schedule with slides and notebooks, setup, how to cite
 CITATION.cff   citation metadata (GitHub's "Cite this repository")
+LICENSE        MIT License, for the code
+LICENSE-CONTENT.md   CC BY 4.0, for the slides, text and reading lists
+slides/        PDF copies of the four lectures
+notebooks/     copies of the five Colab notebooks (.ipynb), as taught
 reading/       reading lists, one per day
 data/          the stimulus file format for your own data, with a small example file
 ```
 
-<!-- TODO: license (e.g. CC BY 4.0 for slides and text, MIT for code) -->
+The Colab links in the schedule point to the live notebooks and slides. The copies in `slides/` and `notebooks/` are snapshots of the versions taught in Tromsø, so that the materials stay available and citable if a link changes.
+
+## License
+
+The code in the notebooks is released under the [MIT License](LICENSE). The slides, the text of the notebooks, the reading lists and this README are released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CONTENT.md): you may reuse and adapt them, also in your own teaching, as long as you credit the source (see *How to cite*). Figures and other material from other authors that appear on the slides remain under their own licenses.
