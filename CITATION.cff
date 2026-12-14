@@ -2,10 +2,8 @@ cff-version: 1.2.0
 message: "If you use or adapt these materials, please cite them as below."
 title: "Language models for linguistic research: Materials for the C-LaBL Methods Workshop"
 type: software
-version: "1.0"
-license:
-  - MIT
-  - CC-BY-4.0
+version: "1.0.1"
+license: CC-BY-4.0
 authors:
   - family-names: Bylinina
     given-names: Lisa
